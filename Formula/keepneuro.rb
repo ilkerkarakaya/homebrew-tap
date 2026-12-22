@@ -1,30 +1,30 @@
 class Keepneuro < Formula
   desc "Local, SHA-256-verified project memory and consistency checker for AI coding agents"
   homepage "https://github.com/ilkerkarakaya/keepneuro"
-  version "2.6.0"
+  version "2.6.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ilkerkarakaya/keepneuro/releases/download/v2.6.0/kn_2.6.0_darwin_arm64.tar.gz"
-      sha256 "d6a903f1c284c5689a85f8a0057919f453d59562fba8d6422aa74ec086f3f14f"
+      url "https://github.com/ilkerkarakaya/keepneuro/releases/download/v2.6.2/kn_2.6.2_darwin_arm64.tar.gz"
+      sha256 "dfa4782485bb6e346fbb9e1b16ca6d6726016adb7b576cad74573dd30d3ddc8b"
     end
 
     on_intel do
-      url "https://github.com/ilkerkarakaya/keepneuro/releases/download/v2.6.0/kn_2.6.0_darwin_amd64.tar.gz"
-      sha256 "d11eadfdfdee0e73636757c5bf1a3171cc0bbb2449d99375032efdd07879f8c9"
+      url "https://github.com/ilkerkarakaya/keepneuro/releases/download/v2.6.2/kn_2.6.2_darwin_amd64.tar.gz"
+      sha256 "ebb8334605b598fb138b4f6a675c860fc20c653949bbcec56f4bd847bda3ffa2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ilkerkarakaya/keepneuro/releases/download/v2.6.0/kn_2.6.0_linux_arm64.tar.gz"
-      sha256 "f2c955543dba26edf41af95e3b2768ff195f8f9adcb22c6b51460a9fe253293a"
+      url "https://github.com/ilkerkarakaya/keepneuro/releases/download/v2.6.2/kn_2.6.2_linux_arm64.tar.gz"
+      sha256 "fb1210e07497f17ea1d04e8ffcc85e4f3b917802e7b55e2f4e9f7daee7ae96d5"
     end
 
     on_intel do
-      url "https://github.com/ilkerkarakaya/keepneuro/releases/download/v2.6.0/kn_2.6.0_linux_amd64.tar.gz"
-      sha256 "632d9bc892e07193b303c1a815acf2ba9fbbc6bbaefcf3ab494c1d2b8e92a493"
+      url "https://github.com/ilkerkarakaya/keepneuro/releases/download/v2.6.2/kn_2.6.2_linux_amd64.tar.gz"
+      sha256 "a49cfacc3a2d33aee4348fdffa20a2b0ed1613e0211361d0667e00086dcc9dc8"
     end
   end
 
